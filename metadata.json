@@ -1,0 +1,6 @@
+{
+  "name": "QNX Global Hackathon 2026 Briefing",
+  "description": "Verified guide, live deadline countdown, track explorer, prize breakdown, and submission readiness planner for the QNX Global Hackathon 2026 on Devpost.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
